@@ -1,0 +1,6 @@
+{
+  "name": "EVENT DROP",
+  "description": "Discover Events. Join Communities. Make Memories. Modern college event discovery, custom team roles, automatic event groups, reminders, and AI event tools.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
